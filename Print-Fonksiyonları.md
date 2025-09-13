@@ -29,6 +29,3 @@ Hello world!
 Bilgilendirme: Print fonksiyonları prototip amaçlıdır. Genellikle kullanılmaz.
 
 Ek bilgi: v1 sürümünde print fonksiyonları document.write() kullandıkları için sayfayı sıfırlıyordu. Artık sıfırlamıyor.
-  
-  
-Copyright ©2025 EzoraDOM The Functions 
